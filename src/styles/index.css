@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Punto de entrada de estilos.
+ *
+ * Tailwind se mantiene sin preflight para no alterar el diseño heredado.
+ * Los estilos visuales actuales viven en src/styles/legacy y se irán
+ * sustituyendo por utilidades de Tailwind de forma incremental.
+ */

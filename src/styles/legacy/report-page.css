@@ -1,0 +1,30 @@
+/* Estilos que estaban embebidos en el <head> de informe.html. */
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+.report-content .mermaid {
+  overflow-x: auto;
+}
+
+.mermaid-loading {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.report-content .card-custom {
+  background: white;
+  border-radius: 17px;
+  box-shadow: 0 4px 14px #161b4410;
+}
+
+@media print {
+  .report-content .mermaid {
+    break-inside: avoid;
+  }
+}

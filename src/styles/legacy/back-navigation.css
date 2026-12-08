@@ -1,0 +1,50 @@
+.boli-back {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #efc2c6;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fff, var(--brand-soft));
+  color: var(--brand-strong);
+  font-size: 19px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(160, 18, 28, 0.08);
+  transition:
+    transform 0.18s ease,
+    filter 0.18s ease,
+    background 0.18s ease;
+}
+
+.boli-back:hover {
+  background: #fff;
+  filter: brightness(1.02);
+  transform: translateX(-3px);
+}
+
+.boli-back:focus-visible {
+  outline: 3px solid #f3b6bb;
+  outline-offset: 3px;
+}
+
+.topbar-new .boli-back {
+  margin-right: 2px;
+}
+
+.report-controls > .boli-back {
+  margin-right: 8px;
+}
+
+body:not(.light-theme) .boli-back {
+  border-color: #4a2328;
+  background: #211013;
+  color: #ff8a91;
+}
+
+@media print {
+  .boli-back {
+    display: none !important;
+  }
+}

@@ -1,0 +1,208 @@
+export const navByRole = {
+  guest: [
+    {
+      to: '/inicio',
+      label: 'Inicio',
+      icon: 'house-door-fill',
+      tooltip: 'Volver a la página principal de la juguetería',
+    },
+    {
+      to: '/catalogo',
+      label: 'Catálogo',
+      icon: 'shop-window',
+      tooltip: 'Explorar todos los juguetes disponibles',
+    },
+    { to: '/proyecto/generalidades', label: 'I. Generalidades', icon: 'book', tooltip: 'Generalidades y marco teórico' },
+    { to: '/proyecto/estructurado', label: 'II. Estructurado', icon: 'diagram-3', tooltip: 'Análisis y diseño estructurado' },
+    { to: '/proyecto/objetos', label: 'III. Orientado a objetos', icon: 'boxes', tooltip: 'Análisis y diseño orientado a objetos' },
+    { to: '/videos', label: 'Videos', icon: 'camera-video', tooltip: 'Videos del proyecto' },
+  ],
+  cliente: [
+    {
+      to: '/inicio',
+      label: 'Inicio',
+      icon: 'house-door-fill',
+      tooltip: 'Volver a la página principal de la juguetería',
+    },
+    {
+      to: '/catalogo',
+      label: 'Catálogo',
+      icon: 'shop-window',
+      tooltip: 'Explorar todos los juguetes disponibles',
+    },
+    {
+      to: '/mis-compras',
+      label: 'Mis compras',
+      icon: 'receipt',
+      tooltip: 'Consultar el historial y detalle de tus pedidos',
+    },
+    {
+      to: '/mi-cuenta',
+      label: 'Mi cuenta',
+      icon: 'person-circle',
+      tooltip: 'Ver el resumen de tu cuenta y tus datos',
+    },
+  ],
+  empleado: [
+    {
+      to: '/empleado',
+      label: 'Panel',
+      icon: 'speedometer2',
+      tooltip: 'Ir al panel de trabajo del empleado',
+    },
+    {
+      to: '/catalogo',
+      label: 'Catálogo',
+      icon: 'shop-window',
+      tooltip: 'Explorar todos los juguetes disponibles',
+    },
+    {
+      to: '/productos',
+      label: 'Productos',
+      icon: 'box-seam',
+      tooltip: 'Consultar y gestionar las existencias de juguetes',
+    },
+    {
+      to: '/ventas',
+      label: 'Ventas',
+      icon: 'receipt',
+      tooltip: 'Registrar y consultar las ventas de la tienda',
+    },
+    {
+      label: 'Inventario',
+      icon: 'boxes',
+      tooltip: 'Abrir las opciones de inventario y almacenes',
+      children: [
+        {
+          to: '/entradas',
+          label: 'Entradas',
+          icon: 'box-arrow-in-down',
+          tooltip: 'Registrar el ingreso de mercadería al inventario',
+        },
+        {
+          to: '/salidas',
+          label: 'Salidas',
+          icon: 'box-arrow-up-right',
+          tooltip: 'Registrar retiros y ajustes de existencias',
+        },
+        {
+          to: '/transferencias',
+          label: 'Transferencias',
+          icon: 'arrow-left-right',
+          tooltip: 'Mover productos entre almacenes',
+        },
+        {
+          to: '/kardex',
+          label: 'Kardex',
+          icon: 'journal-text',
+          tooltip: 'Consultar el historial de movimientos del inventario',
+        },
+        {
+          to: '/alertas',
+          label: 'Alertas',
+          icon: 'bell',
+          tooltip: 'Revisar los productos que necesitan reposición',
+        },
+      ],
+    },
+    {
+      to: '/reportes',
+      label: 'Reportes',
+      icon: 'bar-chart',
+      tooltip: 'Consultar estadísticas y resultados de la tienda',
+    },
+  ],
+  admin: [
+    {
+      to: '/admin',
+      label: 'Panel',
+      icon: 'speedometer2',
+      tooltip: 'Ir al panel general de administración',
+    },
+    {
+      to: '/catalogo',
+      label: 'Catálogo',
+      icon: 'shop-window',
+      tooltip: 'Explorar todos los juguetes disponibles',
+    },
+    {
+      to: '/productos',
+      label: 'Productos',
+      icon: 'box-seam',
+      tooltip: 'Agregar, editar y consultar juguetes',
+    },
+    {
+      to: '/ventas',
+      label: 'Ventas',
+      icon: 'receipt',
+      tooltip: 'Registrar y consultar las ventas de la tienda',
+    },
+    {
+      to: '/admin/usuarios',
+      label: 'Usuarios',
+      icon: 'people',
+      tooltip: 'Administrar las cuentas y roles del sistema',
+    },
+    {
+      label: 'Inventario',
+      icon: 'boxes',
+      tooltip: 'Abrir las opciones de inventario y almacenes',
+      children: [
+        {
+          to: '/categorias',
+          label: 'Categorías',
+          icon: 'tags',
+          tooltip: 'Gestionar las categorías del catálogo',
+        },
+        {
+          to: '/almacenes',
+          label: 'Almacenes',
+          icon: 'houses',
+          tooltip: 'Gestionar las ubicaciones del inventario',
+        },
+        {
+          to: '/proveedores',
+          label: 'Proveedores',
+          icon: 'truck',
+          tooltip: 'Gestionar los proveedores de la tienda',
+        },
+        {
+          to: '/entradas',
+          label: 'Entradas',
+          icon: 'box-arrow-in-down',
+          tooltip: 'Registrar el ingreso de mercadería al inventario',
+        },
+        {
+          to: '/salidas',
+          label: 'Salidas',
+          icon: 'box-arrow-up-right',
+          tooltip: 'Registrar retiros y ajustes de existencias',
+        },
+        {
+          to: '/transferencias',
+          label: 'Transferencias',
+          icon: 'arrow-left-right',
+          tooltip: 'Mover productos entre almacenes',
+        },
+        {
+          to: '/kardex',
+          label: 'Kardex',
+          icon: 'journal-text',
+          tooltip: 'Consultar el historial de movimientos del inventario',
+        },
+        {
+          to: '/alertas',
+          label: 'Alertas',
+          icon: 'bell',
+          tooltip: 'Revisar los productos que necesitan reposición',
+        },
+      ],
+    },
+    {
+      to: '/reportes',
+      label: 'Reportes',
+      icon: 'bar-chart',
+      tooltip: 'Consultar estadísticas y resultados de la tienda',
+    },
+  ],
+}

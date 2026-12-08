@@ -1,0 +1,808 @@
+[
+  {
+    "id": 1,
+    "title": "1. Introducción",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "La transformación digital del comercio minorista y mayorista exige que las empresas cuenten con herramientas tecnológicas integradas capaces de articular la atención al cliente con el control operativo interno. En este contexto, la empresa Boliviamar, dedicada a la comercialización de juguetes y material de escritorio, enfrenta el desafío de modernizar sus canales de venta y abandonar los mecanismos manuales de registro de existencias.",
+        "page": 3
+      },
+      {
+        "type": "text",
+        "text": "El presente informe documenta el análisis, diseño y desarrollo de un Sistema Web integral para Boliviamar bajo dos enfoques complementarios de la ingeniería de software: el Análisis y Diseño Estructurado y el Análisis y Diseño Orientado a Objetos (UML). La solución tecnológica unifica en una sola plataforma una Tienda Virtual (E-Commerce) orientada al público consumidor y un Módulo de Gestión de Inventario, Kardex y Punto de Venta destinado a los trabajadores y administradores de la empresa.",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "2. Antecedentes de Boliviamar",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Boliviamar es una empresa comercial enfocada en la distribución y venta al detalle de dos líneas principales de productos: artículos de juguetería (didácticos, recreativos, coleccionables y de temporada) y material de escritorio (útiles escolares, papelería de oficina, instrumentos de dibujo y suministros administrativos). Durante su trayectoria comercial, la empresa ha consolidado una cartera recurrente de clientes minoristas, padres de familia, estudiantes e instituciones.",
+        "page": 3
+      },
+      {
+        "type": "text",
+        "text": "Históricamente, las operaciones de Boliviamar se han ejecutado de manera presencial en punto de venta físico, apoyándose en cuadernos de notas y hojas de cálculo aisladas para el seguimiento de mercadería. Con el crecimiento del catálogo y la alta rotación estacional (campañas escolares, Día del Niño y fiestas de fin de año), dicho esquema operativo evidenció limitaciones críticas en la velocidad de atención, visibilidad del catálogo y exactitud del inventario.",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "3. Planteamiento del Problema",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Actualmente, Boliviamar carece de un canal digital de exhibición y venta que permita a los clientes consultar disponibilidad y adquirir juguetes o material de escritorio de forma remota. Paralelamente, los trabajadores responsables del almacén y mostrador registran entradas, salidas y ventas sin una sincronización en tiempo real, lo que origina discrepancias entre el stock físico y el registrado.",
+        "page": 4
+      },
+      {
+        "type": "text",
+        "text": "Entre los síntomas más relevantes identificados en la operación actual destacan: quiebres de stock imprevistos en artículos de alta demanda por falta de alertas tempranas; demoras en la elaboración de reportes de ventas y movimientos (Kardex); duplicidad de registros entre ventas presenciales y pedidos recibidos por mensajería informal; y pérdida de oportunidades comerciales frente a competidores con presencia web.",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "4. Árbol de Problemas",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A continuación, se estructura la relación causa-efecto que fundamenta la intervención tecnológica en la empresa Boliviamar:",
+        "page": 5
+      },
+      {
+        "type": "image",
+        "text": "diagrama-5.png",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "5. Formulación del Problema",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "¿De qué manera el análisis, diseño e implementación de un sistema web que integre una tienda virtual y un módulo de gestión de inventario permitirá optimizar el proceso de comercialización y el control de existencias de juguetes y material de escritorio en la empresa Boliviamar?",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "6. Propósito del Estudio",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "El propósito del estudio es diseñar y construir una solución de software web modular, escalable y centrada en la usabilidad que automatice tanto el ciclo de compra en línea de los clientes como los flujos operativos internos de almacén, Kardex y punto de venta de Boliviamar, aplicando rigurosamente los estándares del paradigma estructurado y del lenguaje unificado de modelado (UML).",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "7. Objetivo General",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Desarrollar un Sistema Web de Tienda Virtual y Gestión de Inventario para la empresa Boliviamar, aplicando las metodologías de Análisis y Diseño Estructurado y Orientado a Objetos, con el fin de agilizar la comercialización de juguetes y material de escritorio y garantizar el control en tiempo real de las existencias.",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "8. Objetivos Específicos",
+    "blocks": [
+      {
+        "type": "bullet",
+        "text": "Relevar y especificar los requisitos funcionales, no funcionales y reglas de negocio de los procesos comerciales y de almacén de Boliviamar.",
+        "page": 6
+      },
+      {
+        "type": "bullet",
+        "text": "Elaborar el modelado estructurado del sistema mediante el Diagrama de Contexto, Diagramas de Flujo de Datos (DFD Niveles 0, 1 y 2), Diccionario de Datos y Modelo Entidad-Relación (MER).",
+        "page": 6
+      },
+      {
+        "type": "bullet",
+        "text": "Diseñar la arquitectura orientada a objetos empleando diagramas UML de Casos de Uso, Clases, Actividades, Secuencia y Estados.",
+        "page": 6
+      },
+      {
+        "type": "bullet",
+        "text": "Implementar la aplicación web responsiva con control de acceso basado en roles (Cliente, Trabajador y Administrador) que sincronice automáticamente cada venta web o presencial con el Kardex y las alertas de stock mínimo.",
+        "page": 6
+      },
+      {
+        "type": "bullet",
+        "text": "Validar el funcionamiento integral del sistema mediante pruebas funcionales de extremo a extremo y publicación incremental en entorno web.",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "9. Métodos e Instrumentos de Investigación",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "El desarrollo del proyecto se enmarca en un enfoque aplicado y tecnológico, combinando técnicas de levantamiento de requerimientos con un ciclo de vida iterativo e incremental:",
+        "page": 7
+      },
+      {
+        "type": "bullet",
+        "text": "Observación Directa y Análisis Documental:  Recolección y análisis de datos sobre el catálogo real de juguetes y artículos de escritorio, políticas de precios, umbrales de stock mínimo y flujos de despacho.",
+        "page": 7
+      },
+      {
+        "type": "bullet",
+        "text": "Entrevistas Estructuradas por Rol:  Definición de necesidades operativas diferenciadas para compradores externos, personal de almacén/mostrador y gerencia administrativa.",
+        "page": 7
+      },
+      {
+        "type": "bullet",
+        "text": "Instrumentos de Ingeniería de Software:  Uso de herramientas automatizadas de modelado (Draw.io y Enterprise Architect) para garantizar consistencia sintáctica entre diagramas DFD, MER y UML, junto con el stack React, JavaScript, CSS/Tailwind y persistencia estructurada.",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "10. Justificación",
+    "blocks": [
+      {
+        "type": "bullet",
+        "text": "Justificación Tecnológica:  Proporciona a Boliviamar una plataforma moderna basada en tecnologías web estándar, con arquitectura desacoplada por capas, interfaz intuitiva y renderizado dinámico de reportes y métricas.",
+        "page": 7
+      },
+      {
+        "type": "bullet",
+        "text": "Justificación Económica y Operativa:  Reduce costos operativos asociados a pérdidas de inventario, errores de facturación manual y tiempos muertos en el conteo físico, mientras amplía el alcance comercial hacia compradores digitales.",
+        "page": 7
+      },
+      {
+        "type": "bullet",
+        "text": "Justificación Social:  Mejora la experiencia de compra del cliente final mediante transparencia en precios y disponibilidad, y facilita el trabajo diario de los empleados con alertas visuales y Kardex automatizado.",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "11. Alcances y Límites",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "11.1. Alcances del Sistema",
+        "page": 8
+      },
+      {
+        "type": "bullet",
+        "text": "Módulo Público / Cliente: Registro e inicio de sesión, exploración de catálogo categorizado (Juguetes y Material de Escritorio), vista detallada de productos, gestión de carrito de compras, proceso de checkout e historial de pedidos.",
+        "page": 8
+      },
+      {
+        "type": "bullet",
+        "text": "Módulo Trabajador / Almacenero: Panel operativo, registro de movimientos de entrada, salida y ajuste de inventario, consulta de Kardex por producto, visualización de alertas de stock bajo/agotado y registro de ventas en mostrador.",
+        "page": 8
+      },
+      {
+        "type": "bullet",
+        "text": "Módulo Administrador: Gestión completa del catálogo de productos y precios, administración de usuarios y roles, panel ejecutivo con indicadores clave (KPI), historial global de ventas y exportación de reportes en formato CSV.",
+        "page": 8
+      },
+      {
+        "type": "heading",
+        "text": "11.2. Límites del Sistema",
+        "page": 8
+      },
+      {
+        "type": "bullet",
+        "text": "El procesamiento de pagos en línea opera en modo de simulación y validación de orden sin integración directa con pasarelas bancarias externas o emisión tributaria ante el Servicio de Impuestos Nacionales (SIN).",
+        "page": 8
+      },
+      {
+        "type": "bullet",
+        "text": "La persistencia de datos en la versión desplegada utiliza almacenamiento estructurado en navegador (LocalStorage con semilla inicial) preparado para migrar hacia una API REST relacional. La sincronización descrita se limita a la misma instancia del navegador; una operación multiusuario centralizada requiere una API y una base de datos compartida.",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "12. Planificación de Actividades y Marco Teórico",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "12.1. Cronograma de Planificación (Diagrama de Gantt)",
+        "page": 9
+      },
+      {
+        "type": "table",
+        "text": [
+          [
+            "Fase / Actividad",
+            "Oct 2026",
+            "Nov 2026",
+            "Dic 2026",
+            "Entregable Principal"
+          ],
+          [
+            "Fase 1: Levantamiento de información y Marco Teórico",
+            "X",
+            "",
+            "",
+            "Planteamiento, objetivos y planificación"
+          ],
+          [
+            "Fase 2: Análisis y Diseño Estructurado",
+            "X",
+            "X",
+            "",
+            "DFD Niveles 0, 1 y 2, Diccionario de Datos y MER"
+          ],
+          [
+            "Fase 3: Análisis y Diseño Orientado a Objetos (UML)",
+            "",
+            "X",
+            "",
+            "Casos de Uso, Clases, Secuencia y Estados"
+          ],
+          [
+            "Fase 4: Desarrollo Frontend, Tienda e Inventario",
+            "",
+            "X",
+            "X",
+            "Aplicación Web React Boliviamar"
+          ],
+          [
+            "Fase 5: Pruebas, Despliegue URL y Defensa Final",
+            "",
+            "",
+            "X",
+            "Sitio Web publicado e Informe Impreso (08-12-2026)"
+          ]
+        ],
+        "page": 9
+      },
+      {
+        "type": "heading",
+        "text": "12.2. Fundamentos del Marco Teórico",
+        "page": 10
+      },
+      {
+        "type": "bullet",
+        "text": "Análisis y Diseño Estructurado:  Enfoque orientado a procesos que descompone el sistema de forma descendente (top-down) mediante flujos de datos, almacenes y entidades externas (Yourdon / Gane & Sarson).",
+        "page": 10
+      },
+      {
+        "type": "bullet",
+        "text": "Análisis y Diseño Orientado a Objetos:  Paradigma centrado en encapsular datos y comportamiento en clases que colaboran entre sí, estandarizado mediante el Lenguaje Unificado de Modelado (UML 2.5).",
+        "page": 10
+      },
+      {
+        "type": "bullet",
+        "text": "Gestión de Inventario y Kardex:  Registro cronológico y sistemático de entradas, salidas y saldos de cada ítem comercializado, indispensable para auditar la rotación y reposición de mercancías.",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "13. Requisitos Funcionales y No Funcionales",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "13.1. Requisitos Funcionales (RF)",
+        "page": 11
+      },
+      {
+        "type": "table",
+        "text": [
+          [
+            "Código",
+            "Nombre del Requisito",
+            "Descripción Funcional"
+          ],
+          [
+            "RF-01",
+            "Gestión de Autenticación y Roles",
+            "El sistema debe permitir el registro de clientes y el inicio de sesión diferenciado para Cliente, Trabajador y Administrador."
+          ],
+          [
+            "RF-02",
+            "Catálogo Virtual y Búsqueda",
+            "Permitir filtrar y buscar productos por categoría (Juguetes, Material de Escritorio), nombre o disponibilidad."
+          ],
+          [
+            "RF-03",
+            "Carrito de Compras y Checkout",
+            "Permitir agregar ítems validando stock disponible, calcular subtotales/total y confirmar pedidos en línea."
+          ],
+          [
+            "RF-04",
+            "Punto de Venta Presencial (POS)",
+            "Permitir a trabajadores y administradores registrar ventas directas en tienda física descontando stock al instante."
+          ],
+          [
+            "RF-05",
+            "Gestión de Productos (CRUD)",
+            "Permitir al administrador crear, editar, activar/desactivar productos y definir precios y stock mínimo."
+          ],
+          [
+            "RF-06",
+            "Movimientos de Inventario",
+            "Registrar entradas por compra a proveedor, salidas internas y ajustes de inventario con motivo y usuario responsable."
+          ],
+          [
+            "RF-07",
+            "Control de Kardex",
+            "Generar automáticamente el historial cronológico de entradas, salidas y saldo resultante por cada producto."
+          ]
+        ],
+        "page": 11
+      },
+      {
+        "type": "table",
+        "text": [
+          [
+            "Código",
+            "Nombre del Requisito",
+            "Descripción Funcional"
+          ],
+          [
+            "RF-08",
+            "Alertas de Stock Mínimo",
+            "Detectar automáticamente cuando el stock actual sea menor o igual al stock mínimo y notificar al personal interno."
+          ],
+          [
+            "RF-09",
+            "Reportes y Exportación CSV",
+            "Visualizar indicadores de ventas/inventario en dashboards y exportar tablas de reportes a formato CSV."
+          ]
+        ],
+        "page": 12
+      },
+      {
+        "type": "heading",
+        "text": "13.2. Requisitos No Funcionales (RNF)",
+        "page": 12
+      },
+      {
+        "type": "table",
+        "text": [
+          [
+            "Código",
+            "Categoría",
+            "Especificación Técnica"
+          ],
+          [
+            "RNF-01",
+            "Usabilidad",
+            "Interfaz web intuitiva, limpia y adaptativa (Responsive Design) para escritorio, tablet y dispositivos móviles."
+          ],
+          [
+            "RNF-02",
+            "Seguridad",
+            "Control de acceso basado en rutas protegidas según el rol del usuario autenticado."
+          ],
+          [
+            "RNF-03",
+            "Rendimiento",
+            "Tiempo de respuesta inferior a 1 segundo en filtros de catálogo, cálculos de carrito y renderizado de Kardex."
+          ],
+          [
+            "RNF-04",
+            "Integridad de Datos",
+            "Ninguna venta o salida de almacén puede dejar un producto con stock negativo."
+          ],
+          [
+            "RNF-05",
+            "Mantenibilidad",
+            "Arquitectura modular en componentes reutilizables y contextos de estado desacoplados."
+          ]
+        ],
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "14. Reglas de Negocio",
+    "blocks": [
+      {
+        "type": "bullet",
+        "text": "RN-01 (Clasificación y Umbral):  Todo producto registrado en Boliviamar debe pertenecer obligatoriamente a una línea comercial definida (Juguetes o Material de Escritorio) y contar con un umbral de stock mínimo mayor o igual a cero.",
+        "page": 12
+      },
+      {
+        "type": "bullet",
+        "text": "RN-02 (Validación de Disponibilidad):  La cantidad solicitada por un cliente en el carrito o por un vendedor en mostrador nunca puede superar el stock actual disponible en almacén.",
+        "page": 13
+      },
+      {
+        "type": "bullet",
+        "text": "RN-03 (Trazabilidad Obligatoria):  Toda venta confirmada (canal Web o Tienda Física) genera automáticamente una salida en el Kardex y recalcula el saldo del producto en tiempo real.",
+        "page": 13
+      },
+      {
+        "type": "bullet",
+        "text": "RN-04 (Disparo de Alertas):  Si tras una venta o salida el stock actual alcanza un valor menor o igual al stock mínimo configurado, el sistema activa de inmediato una alerta preventiva de reposición.",
+        "page": 13
+      },
+      {
+        "type": "bullet",
+        "text": "RN-05 (Segregación de Funciones):  Únicamente el perfil Administrador posee privilegios para modificar precios unitarios, crear cuentas de trabajadores o dar de baja productos del catálogo.",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "15. Diagrama de Contexto",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "El Diagrama de Contexto delimita la frontera del Sistema Web Boliviamar respecto a las tres entidades externas que interactúan con él: Cliente Web, Trabajador/Almacenero y Administrador.",
+        "page": 14
+      },
+      {
+        "type": "caption",
+        "text": "Figura 1. Diagrama de Contexto – Sistema Web Boliviamar",
+        "page": 14
+      },
+      {
+        "type": "image",
+        "text": "diagrama-14.png",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "16. Diagramas de Flujo de Datos (DFD Niveles 0, 1 y 2)",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "En el DFD Nivel 0 se descompone el sistema en cinco macroprocesos principales (Gestión de Catálogo, Ventas Online/POS, Control de Movimientos/Kardex, Alertas/Reportes y Administración) vinculados a cuatro almacenes lógicos de datos.",
+        "page": 14
+      },
+      {
+        "type": "caption",
+        "text": "Figura 2. Diagrama de Flujo de Datos – DFD Nivel 0",
+        "page": 15
+      },
+      {
+        "type": "image",
+        "text": "diagrama-15.png",
+        "page": 15
+      },
+      {
+        "type": "text",
+        "text": "El DFD Nivel 1 detalla la explosión del Proceso 2.0 (Ventas Online y Carrito) y su acoplamiento directo con el Proceso 3.0 (Actualización de Kardex).",
+        "page": 15
+      },
+      {
+        "type": "caption",
+        "text": "Figura 3. DFD Nivel 1 – Subproceso de Ventas y Sincronización de Kardex",
+        "page": 16
+      },
+      {
+        "type": "image",
+        "text": "diagrama-16.png",
+        "page": 16
+      },
+      {
+        "type": "text",
+        "text": "El DFD Nivel 2 detalla la explosión del subproceso 2.2 (Validar Stock y Carrito).",
+        "page": 16
+      },
+      {
+        "type": "caption",
+        "text": "Figura 4. DFD Nivel 2 – Validación de Stock y Carrito",
+        "page": 17
+      },
+      {
+        "type": "image",
+        "text": "diagrama-17.png",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "17. Diccionario de Datos y Modelo Entidad-Relación (MER)",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "17.1. Diccionario de Datos Principal",
+        "page": 17
+      },
+      {
+        "type": "table",
+        "text": [
+          [
+            "Entidad / Almacén",
+            "Atributo",
+            "Tipo de Dato",
+            "Restricción / Descripción"
+          ],
+          [
+            "USUARIO",
+            "id_usuario",
+            "VARCHAR(36)",
+            "PK. Identificador único del usuario"
+          ],
+          [
+            "USUARIO",
+            "nombre, email, rol",
+            "VARCHAR",
+            "Rol: 'cliente' | 'empleado' | 'admin'"
+          ],
+          [
+            "PRODUCTO",
+            "id_producto, sku",
+            "VARCHAR",
+            "PK / UNIQUE. Código interno del artículo"
+          ],
+          [
+            "PRODUCTO",
+            "nombre, id_categoria",
+            "VARCHAR",
+            "FK hacia CATEGORIA (Juguetes / Escritorio)"
+          ],
+          [
+            "PRODUCTO",
+            "precio_unitario",
+            "DECIMAL(10,2)",
+            "Precio de venta en Bolivianos (Bs.)"
+          ],
+          [
+            "PRODUCTO",
+            "stock_actual, stock_minimo",
+            "INT",
+            "Control de existencias y umbral de alerta"
+          ],
+          [
+            "PEDIDO_VENTA",
+            "id_pedido, canal, estado",
+            "VARCHAR",
+            "PK. Canal: 'web' | 'tienda_fisica'"
+          ],
+          [
+            "DETALLE_VENTA",
+            "cantidad, subtotal",
+            "INT / DECIMAL",
+            "FK id_pedido, FK id_producto"
+          ],
+          [
+            "MOVIMIENTO_INV",
+            "tipo, cantidad, saldo_nuevo",
+            "VARCHAR / INT",
+            "Tipo: 'entrada' | 'salida' | 'ajuste' | 'venta'"
+          ]
+        ],
+        "page": 18
+      },
+      {
+        "type": "heading",
+        "text": "17.2. Modelo Entidad-Relación (MER)",
+        "page": 19
+      },
+      {
+        "type": "caption",
+        "text": "Figura 5. Modelo Entidad-Relación (MER)",
+        "page": 19
+      },
+      {
+        "type": "image",
+        "text": "diagrama-19.png",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "18. Actores y Casos de Uso",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "18.1. Definición de Actores",
+        "page": 20
+      },
+      {
+        "type": "bullet",
+        "text": "Cliente:  Usuario externo que navega el catálogo de juguetes y material de escritorio, administra su carrito, efectúa compras en línea y consulta el estado de sus pedidos.",
+        "page": 20
+      },
+      {
+        "type": "bullet",
+        "text": "Trabajador (Empleado):  Personal operativo de Boliviamar encargado de registrar ingresos de mercadería, salidas, ajustes de almacén, revisar el Kardex, atender alertas de stock y operar el punto de venta.",
+        "page": 20
+      },
+      {
+        "type": "bullet",
+        "text": "Administrador: Responsable general con acceso total para administrar productos, precios, cuentas de usuarios, reportes gerenciales y exportación de datos.",
+        "page": 20
+      },
+      {
+        "type": "heading",
+        "text": "18.2. Diagrama General de Casos de Uso",
+        "page": 21
+      },
+      {
+        "type": "caption",
+        "text": "Figura 6. Diagrama de Casos de Uso UML – Sistema Boliviamar",
+        "page": 21
+      },
+      {
+        "type": "image",
+        "text": "diagrama-21.png",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "19. Diagrama de Clases UML Completo",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "El Diagrama de Clases representa la estructura estática del dominio de Boliviamar, mostrando las clases principales, sus atributos, métodos y relaciones de asociación y composición.",
+        "page": 21
+      },
+      {
+        "type": "caption",
+        "text": "Figura 7. Diagrama de Clases UML – Dominio Boliviamar",
+        "page": 22
+      },
+      {
+        "type": "image",
+        "text": "diagrama-22.png",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "20. Diagrama de Actividades",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "El Diagrama de Actividades modela el flujo operativo desde que un cliente selecciona productos en la tienda virtual hasta la actualización automática del inventario y evaluación de alertas de reposición.",
+        "page": 22
+      },
+      {
+        "type": "caption",
+        "text": "Figura 8. Diagrama de Actividades – Compra en Tienda Virtual y Control de Stock",
+        "page": 23
+      },
+      {
+        "type": "image",
+        "text": "diagrama-23.png",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "21. Diagramas de Secuencia y Estados",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "21.1. Diagrama de Secuencia (Checkout y Sincronización de Kardex)",
+        "page": 23
+      },
+      {
+        "type": "caption",
+        "text": "Figura 9. Diagrama de Secuencia – Confirmación de Compra Web",
+        "page": 23
+      },
+      {
+        "type": "image",
+        "text": "diagrama-24.png",
+        "page": 24
+      },
+      {
+        "type": "heading",
+        "text": "21.2. Diagrama de Estados del Pedido",
+        "page": 24
+      },
+      {
+        "type": "caption",
+        "text": "Figura 10. Diagrama de Estados – Ciclo de Vida de un Pedido en Boliviamar",
+        "page": 24
+      },
+      {
+        "type": "image",
+        "text": "diagrama-25.png",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "22. Arquitectura de Software e Interfaces",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "El sistema web de Boliviamar implementa una arquitectura en tres capas lógicas sobre tecnologías frontend modernas (React 18, Vite, React Router y Context API), separando claramente las vistas de usuario, la lógica de negocio/estado global y los servicios de persistencia y exportación.",
+        "page": 25
+      },
+      {
+        "type": "caption",
+        "text": "Figura 11. Diagrama de Arquitectura Lógica de Software – Boliviamar",
+        "page": 26
+      },
+      {
+        "type": "image",
+        "text": "diagrama-26.png",
+        "page": 26
+      },
+      {
+        "type": "heading",
+        "text": "22.1. Resumen de Interfaces Principales del Sistema",
+        "page": 27
+      },
+      {
+        "type": "table",
+        "text": [
+          [
+            "Módulo / Vista",
+            "Ruta en el Sistema",
+            "Descripción de la Interfaz"
+          ],
+          [
+            "Tienda y Catálogo",
+            "/ y /catalogo",
+            "Escaparate visual de juguetes y material de escritorio con filtros dinámicos y tarjetas de producto."
+          ],
+          [
+            "Carrito y Checkout",
+            "/carrito y /checkout",
+            "Resumen de compra, cálculo de totales y formulario de confirmación con validación de stock."
+          ],
+          [
+            "Panel Trabajador / Admin",
+            "/empleado y /admin",
+            "Tableros con KPIs de inventario, ventas del día, alertas críticas y accesos rápidos."
+          ],
+          [
+            "Kardex y Movimientos",
+            "/kardex y /movimientos",
+            "Registro tabular auditado de entradas, salidas y saldos históricos por producto."
+          ],
+          [
+            "Punto de Venta (POS)",
+            "/admin/nueva-venta",
+            "Interfaz ágil para registrar ventas presenciales en tienda con descuento inmediato de stock."
+          ],
+          [
+            "Reportes y Usuarios",
+            "/reportes y /admin/usuarios",
+            "Generación de reportes exportables en CSV y gestión de roles de acceso."
+          ]
+        ],
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "23. Publicación incremental y entrega",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "La planificación contempla la publicación inicial del sitio web y su contenido entre el 27 y el 29 de octubre de 2026, así como la publicación de la URL del proyecto, la entrega impresa y la defensa el 8 de diciembre de 2026. La URL definitiva debe ser proporcionada por el equipo y verificada antes de la entrega.",
+        "page": 27
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Rompecabezas de animales de colores">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="78%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#eef9ff"/>
+      <stop offset="1" stop-color="#c9e7ff"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6bd7e"/>
+      <stop offset="1" stop-color="#c97a3c"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a57"/>
+      <stop offset="1" stop-color="#d40000"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#76c7ff"/>
+      <stop offset="1" stop-color="#2b8ed6"/>
+    </linearGradient>
+    <linearGradient id="yellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe882"/>
+      <stop offset="1" stop-color="#f3b400"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8be08f"/>
+      <stop offset="1" stop-color="#3aa54a"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#7a1b22" flood-opacity="0.18"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#7a1b22" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" opacity="0.55">
+    <path d="M-26 358a226 226 0 0 1 452 0" stroke="#ff0000" stroke-width="18" opacity="0.06"/>
+    <path d="M-14 358a214 214 0 0 1 428 0" stroke="#ff8a00" stroke-width="16" opacity="0.06"/>
+    <path d="M-2 358a202 202 0 0 1 404 0" stroke="#ffc83d" stroke-width="14" opacity="0.07"/>
+    <path d="M10 358a190 190 0 0 1 380 0" stroke="#3ecf8e" stroke-width="12" opacity="0.07"/>
+    <path d="M22 358a178 178 0 0 1 356 0" stroke="#3b82f6" stroke-width="10" opacity="0.07"/>
+    <path d="M34 358a166 166 0 0 1 332 0" stroke="#8b5cf6" stroke-width="8" opacity="0.07"/>
+  </g>
+  <circle cx="68" cy="70" r="46" fill="#ffffff" opacity="0.46"/>
+  <circle cx="336" cy="92" r="28" fill="#ffffff" opacity="0.4"/>
+  <circle cx="330" cy="320" r="54" fill="#ffffff" opacity="0.34"/>
+  <circle cx="52" cy="318" r="24" fill="#ffffff" opacity="0.42"/>
+  <g fill="#ffffff" opacity="0.55">
+    <path d="M54 70c9-15 30-14 37-1 8-8 22-4 24 7H42c1-9 7-12 12-6z"/>
+    <path d="M312 54c7-11 22-10 27 0 6-5 16-2 18 5h-52c1-6 4-8 7-5z" opacity="0.75"/>
+  </g>
+  <g fill="#ffd166" opacity="0.8">
+    <path d="M322 126l2.6 6.2 6.2 2.6-6.2 2.6-2.6 6.2-2.6-6.2-6.2-2.6 6.2-2.6z"/>
+    <path d="M74 246l2 4.8 4.8 2-4.8 2-2 4.8-2-4.8-4.8-2 4.8-2z" opacity="0.7"/>
+  </g>
+  <g fill="#ff5a57" opacity="0.28">
+    <circle cx="348" cy="206" r="4"/>
+    <circle cx="42" cy="150" r="3"/>
+  </g>
+  <path d="M0 340c80-26 150 18 230-4 70-20 120 6 170-6v70H0z" fill="#ffffff" opacity="0.3"/>
+  <ellipse cx="200" cy="342" rx="122" ry="21" fill="#7a1b22" opacity="0.1"/>
+  <g filter="url(#shadow)">
+
+    <g transform="rotate(-6 160 160)">
+      <rect x="104" y="104" width="102" height="102" rx="18" fill="url(#red)"/>
+      <circle cx="206" cy="155" r="18" fill="url(#red)"/>
+      <circle cx="155" cy="104" r="18" fill="#eef9ff"/>
+      <circle cx="150" cy="150" r="22" fill="#fff" opacity="0.22"/>
+    </g>
+    <g transform="rotate(5 258 156)">
+      <rect x="206" y="106" width="100" height="100" rx="18" fill="url(#blue)"/>
+      <circle cx="256" cy="206" r="17" fill="url(#blue)"/>
+      <circle cx="206" cy="156" r="18" fill="#eef9ff"/>
+      <path d="M238 148c8-12 28-8 28 8 0 12-18 22-18 22s-18-10-18-22c0-6 4-9 8-8z" fill="#fff" opacity="0.62"/>
+    </g>
+    <g transform="rotate(4 160 258)">
+      <rect x="106" y="212" width="100" height="100" rx="18" fill="url(#yellow)"/>
+      <circle cx="156" cy="212" r="17" fill="#eef9ff"/>
+      <circle cx="206" cy="262" r="18" fill="url(#yellow)"/>
+      <circle cx="156" cy="262" r="20" fill="#fff" opacity="0.28"/>
+    </g>
+    <g transform="rotate(-5 260 260)">
+      <rect x="208" y="210" width="100" height="100" rx="18" fill="url(#green)"/>
+      <circle cx="258" cy="310" r="18" fill="url(#green)"/>
+      <circle cx="258" cy="260" r="17" fill="#eef9ff"/>
+      <path d="M236 258c4-10 18-12 26-4 8 8 6 20-4 26-10 6-24 0-26-8-1-5 1-10 4-14z" fill="#fff" opacity="0.5"/>
+    </g>
+    <g fill="#fff" opacity="0.7">
+      <circle cx="126" cy="128" r="5"/><circle cx="230" cy="132" r="5"/>
+      <circle cx="128" cy="238" r="5"/><circle cx="232" cy="236" r="5"/>
+    </g>
+
+  </g>
+</svg>
